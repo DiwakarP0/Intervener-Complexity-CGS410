@@ -1,0 +1,55 @@
+======================================================================
+STATISTICAL INFERENCE — Intervener Complexity
+======================================================================
+
+[Test 1] Chi-square: NOUN+ADP+ADV share vs uniform baseline (3/13 = 23.08%)
+----------------------------------------------------------------------
+  English   : NOUN+ADP+ADV =  35.7%   χ² =    2352.6   p = 0.00e+00
+  French    : NOUN+ADP+ADV =  39.9%   χ² =    4617.2   p = 0.00e+00
+  German    : NOUN+ADP+ADV =  41.2%   χ² =    6645.9   p = 0.00e+00
+  Spanish   : NOUN+ADP+ADV =  42.8%   χ² =    6101.6   p = 0.00e+00
+  Russian   : NOUN+ADP+ADV =  43.6%   χ² =    4568.3   p = 0.00e+00
+  Arabic    : NOUN+ADP+ADV =  51.1%   χ² =    9603.2   p = 0.00e+00
+  Hindi     : NOUN+ADP+ADV =  57.5%   χ² =   29339.2   p = 0.00e+00
+  Turkish   : NOUN+ADP+ADV =  51.4%   χ² =   11835.4   p = 0.00e+00
+  Chinese   : NOUN+ADP+ADV =  44.0%   χ² =    8730.9   p = 0.00e+00
+  Japanese  : NOUN+ADP+ADV =  62.1%   χ² =   32974.8   p = 0.00e+00
+
+[Test 2] Spearman correlation: dep length ↔ mean intervener arity
+----------------------------------------------------------------------
+  English   : ρ = +0.716   p = 0.00e+00   n = 10,284
+  French    : ρ = +0.748   p = 0.00e+00   n = 10,867
+  German    : ρ = +0.808   p = 0.00e+00   n = 10,303
+  Spanish   : ρ = +0.760   p = 0.00e+00   n = 10,407
+  Russian   : ρ = +0.774   p = 0.00e+00   n = 7,798
+  Arabic    : ρ = +0.807   p = 0.00e+00   n = 7,269
+  Hindi     : ρ = +0.826   p = 0.00e+00   n = 9,435
+  Turkish   : ρ = +0.845   p = 0.00e+00   n = 6,384
+  Chinese   : ρ = +0.814   p = 0.00e+00   n = 9,589
+  Japanese  : ρ = +0.840   p = 0.00e+00   n = 10,458
+
+[Test 3] P(phrase_len = 1) — single-word interveners
+----------------------------------------------------------------------
+  English   : P(phrase_len = 1) = 0.814   median = 1
+  French    : P(phrase_len = 1) = 0.813   median = 1
+  German    : P(phrase_len = 1) = 0.732   median = 1
+  Spanish   : P(phrase_len = 1) = 0.801   median = 1
+  Russian   : P(phrase_len = 1) = 0.751   median = 1
+  Arabic    : P(phrase_len = 1) = 0.720   median = 1
+  Hindi     : P(phrase_len = 1) = 0.660   median = 1
+  Turkish   : P(phrase_len = 1) = 0.625   median = 1
+  Chinese   : P(phrase_len = 1) = 0.700   median = 1
+  Japanese  : P(phrase_len = 1) = 0.731   median = 1
+
+[Test 4] P(arity ≤ 1) — low-arity interveners
+----------------------------------------------------------------------
+  English   : P(arity ≤ 1) = 0.910   mean arity = 0.320
+  French    : P(arity ≤ 1) = 0.892   mean arity = 0.349
+  German    : P(arity ≤ 1) = 0.854   mean arity = 0.491
+  Spanish   : P(arity ≤ 1) = 0.885   mean arity = 0.372
+  Russian   : P(arity ≤ 1) = 0.907   mean arity = 0.374
+  Arabic    : P(arity ≤ 1) = 0.883   mean arity = 0.434
+  Hindi     : P(arity ≤ 1) = 0.836   mean arity = 0.577
+  Turkish   : P(arity ≤ 1) = 0.847   mean arity = 0.597
+  Chinese   : P(arity ≤ 1) = 0.864   mean arity = 0.509
+  Japanese  : P(arity ≤ 1) = 0.839   mean arity = 0.529

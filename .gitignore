@@ -1,0 +1,69 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+develop-eggs/
+.installed.cfg
+MANIFEST
+
+# ---------------------------------------------------------------------------
+# Virtual environments
+# ---------------------------------------------------------------------------
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# ---------------------------------------------------------------------------
+# Jupyter / notebooks
+# ---------------------------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# ---------------------------------------------------------------------------
+# IDEs and editors
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+.ropeproject
+
+# ---------------------------------------------------------------------------
+# OS
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------------
+# Project-specific large artefacts
+# (uncomment to exclude when the repo gets too big — by default we keep
+#  results/ tracked because the file sizes are modest)
+# ---------------------------------------------------------------------------
+# results/interveners.csv
+# results/edges.csv
+
+# Treebank data — intentionally NOT committed.
+# Run `python src/download_data.py` to regenerate.
+data/UD/*.conllu
+
+# Logs and temp files
+*.log
+*.tmp
+.cache/

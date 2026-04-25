@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+title: >-
+  Empirical Distribution of Intervener Complexity in
+  Natural Language Dependencies
+message: >-
+  If you use this software, please cite both this work and the original
+  methodology paper by Yadav, Mittal & Husain (2022).
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Rohit
+    affiliation: "Indian Institute of Technology"
+  - family-names: Prajapati
+    given-names: Diwakar
+    affiliation: "Indian Institute of Technology"
+date-released: 2025-04-25
+license: MIT
+keywords:
+  - computational linguistics
+  - dependency grammar
+  - dependency length minimization
+  - universal dependencies
+  - syntactic complexity
+  - psycholinguistics
+abstract: >-
+  An empirical, cross-linguistic study of the syntactic profile of
+  intervening nodes in natural-language dependencies, using the Parallel
+  Universal Dependencies (PUD) test treebanks for ten typologically
+  diverse languages.  Tests four hypotheses about intervener part-of-
+  speech, arity, phrase length, and modification target, and finds
+  uniform support for the prediction that interveners are short, low-
+  arity items dominated by NOUN and ADP categories.
+references:
+  - type: article
+    title: >-
+      A Reappraisal of Dependency Length Minimization as a Linguistic
+      Universal
+    authors:
+      - family-names: Yadav
+        given-names: Himanshu
+      - family-names: Mittal
+        given-names: Shubham
+      - family-names: Husain
+        given-names: Samar
+    journal: Open Mind
+    volume: 6
+    start: 147
+    end: 168
+    year: 2022
+    doi: 10.1162/opmi_a_00060

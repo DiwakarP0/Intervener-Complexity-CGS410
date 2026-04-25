@@ -1,0 +1,22 @@
+# ---------------------------------------------------------------------------
+# Empirical Distribution of Intervener Complexity in Natural Language Deps
+# CGS410 project — Python dependencies
+# Tested with Python 3.10 / 3.11 on Ubuntu 22.04 and macOS 14
+# ---------------------------------------------------------------------------
+
+# CONLL-U parser used for reading dependency treebanks
+conllu>=4.5.3,<5.0
+
+# Graph representation of dependency trees
+networkx>=3.1,<4.0
+
+# Numeric / data-frame backbone
+numpy>=1.24,<2.0
+pandas>=2.0,<3.0
+
+# Statistical inference (chi-square, Spearman correlation)
+scipy>=1.10,<2.0
+
+# Plotting
+matplotlib>=3.7,<4.0
+seaborn>=0.13,<0.14
